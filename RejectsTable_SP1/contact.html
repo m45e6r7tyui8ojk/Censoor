@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>CSSTEST</title>
+        <meta name="viewport" content="width=device-width">
+        
+        <!-- jQuery CDN -->
+        <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+
+        <!-- Materialize CDN - CSS & JAVASCRIPT here -->
+        <!-- Compiled and minified CSS -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <!-- Compiled and minified JavaScript -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+        <!-- Google Icon Font -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        
+        <!-- JavaScript/jQuery Function Initialization inside <script> </script>  -->
+        <script>
+            $(document).ready(function() {
+                $('.sidenav').sidenav();
+                $('.parallax').parallax();
+                $('.slider').slider({indicators:false, height:500, interval:2000});
+            });
+        </script>
+        
+    </head>
+    
+    <style>
+        @font-face {
+            font-family: "ArmikoOplima";
+            src: url("ArmikoOplima.otf") format('opentype');
+        }   
+        body {
+            font-family: "ArmikoOplima"
+        }
+        #censoortitle {
+            height: 64px;
+            align-content: center
+        }
+        
+        a {
+        color: white;
+        text-decoration: none;
+        transition: 0.2s;
+        text-shadow: 0px 0px 1px blue, 0px 0px 1px red;
+        }
+
+        a:hover {
+        text-shadow: 8px 0px 1px blue, -8px 0px 1px red;
+
+        }
+        
+        i {
+            margin: 0px 10px;
+        }
+        
+        </style>
+    
+    <body class="black white-text">
+        <nav>
+            <div class="nav-wrapper black">
+                <a href="#" class="brand-logo left">
+                    <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                    <img id="censoortitle" src="Censoor.png">
+                </a>
+                <ul id="nav-mobile" class="right hide-on-med-and-down">
+                    <li><a href="Homepage.html">Homepage</a></li>
+                    <li><a href="information.html">Information</a></li>
+                    <li><a href="FAQ.html">FAQ</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contactus.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+        <ul class="sidenav " id="mobile-demo">
+            <li><a href="Homepage.html">Homepage</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="FAQ.html">FAQ</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+        
+        <hr>
+        <h5 class="center">Your Data is Censoored</h5>
+        <hr>
+        
+        <h1 class="center">Contact Form</h1>
+        <hr>
+        <!--WHATEVER THE WEBSITE IS-->
+        
+        <p class="flow-text center">If you would like to contact us at Censoor, please fill out this form.</p>
+        <hr>
+        <section id="contact" class="section section-contact scrollspy">
+            <div class="container">
+                <!-- Add a new row and insert the Contact Us heading here -->
+
+                <div class="row">
+                    <!-- add formspree.io URL inside action="" -->
+                    <form action="https://formspree.io/f/xzeevwkl" method="POST" class="col s12">
+                        <div class="row">
+                            <div class="input-field col s6">
+                                <i class="material-icons prefix">account_circle</i>
+                                <input id="icon_firstname" type="text" name="firstname" class="validate">
+                                <label for="icon_firstname">First Name</label>
+                            </div>
+                            <div class="input-field col s6">
+                                <i class="material-icons prefix">account_circle</i>
+                                <input id="icon_lastname" type="text" name="lastname" class="validate">
+                                <label for="icon_lastname">Last Name</label>
+                            </div>
+                            <div class="input-field col s6">
+                                <i class="material-icons prefix">email</i>
+                                <input id="icon_email" type="text" name="email" class="validate">
+                                <label for="icon_email">Email</label>
+                            </div>
+                            <div class="input-field col s6">
+                                <i class="material-icons prefix">phone</i>
+                                <input id="icon_telephone" type="tel" class="validate" name="phone">
+                                <label for="icon_telephone">Telephone</label>
+                            </div>
+                            <div class="input-field col s12">
+                                <i class="material-icons prefix">message</i>
+                                <textarea id="textarea1" class="materialize-textarea" name="comment"></textarea>
+                                <label for="textarea1">Comments</label>
+                            </div>
+                        </div>
+                        <input type="submit" value="Submit" class="black btn-large">
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="page-footer black">
+         <hr>
+          <div class="container">
+            <div class="row">
+              <div class="col l4 s12">
+                <h5 class="white-text">Discover More about Censoor</h5>
+                <ul>
+                 <li><a class="grey-text text-lighten-3 valign-wrapper" href="Homepage.html">
+                  <i class="small material-icons">home</i>Home</a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="information.html">
+                  <i class="small material-icons"> info</i> Information </a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="FAQ.html">
+                  <i class="small material-icons">question_answer</i> FAQ</a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="aboutus.html">
+                  <i class="small material-icons">people</i>About Us</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="footer-copyright ">
+            <div class="container center">
+            © Censoor LLC 2026
+            </div>
+          </div>
+        </footer>
+    </body>
+</html>

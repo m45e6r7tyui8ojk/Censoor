@@ -4,35 +4,92 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Censoor | Information & Technology Architecture</title>
-        <link rel="stylesheet" href="csstest.css" />
+        
+        <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+
+        <!-- Materialize CDN - CSS & JAVASCRIPT here -->
+        <!-- Compiled and minified CSS -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <!-- Compiled and minified JavaScript -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+        <!-- Google Icon Font -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        
+        <!-- JavaScript/jQuery Function Initialization inside <script> </script>  -->
+        <script>
+            $(document).ready(function() {
+                $('.sidenav').sidenav();
+                $('.parallax').parallax();
+                $('.slider').slider({indicators:false, height:500, interval:2000});
+            });
+        </script>
+        
     </head>
 
     <style>
         @font-face {
             font-family: "ArmikoOplima";
-            src: url("ArmikoOplima.otf") format("opentype");
-        }
+            src: url("ArmikoOplima.otf") format('opentype');
+        }   
         body {
-            font-family: "ArmikoOplima", Arial, Helvetica, sans-serif;
+            font-family: "ArmikoOplima";
+            text-align: center;
+            margin: 5%, 0%
         }
-    </style>
+        #censoortitle {
+            height: 64px;
+            align-content: center
+        }
+        
+        a {
+        color: white;
+        text-decoration: none;
+        transition: 0.2s;
+        text-shadow: 0px 0px 1px blue, 0px 0px 1px red;
+        }
 
-    <body>
-        <!-- Header & Main Navigation -->
-        <header>
-            <img src="Censoor.png" alt="Censoor Title Logo" id="censoortitle" />
-            <nav>
-                <ul id="pagetab">
+        a:hover {
+        text-shadow: 8px 0px 1px blue, -8px 0px 1px red;
+
+        }
+        
+        i {
+            margin: 0px 10px;
+        }
+        
+        </style>
+    
+    <body class="black white-text">
+        <nav>
+            <div class="nav-wrapper black">
+                <a href="#" class="brand-logo left">
+                    <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                    <img id="censoortitle" src="Censoor.png">
+                </a>
+                <ul id="nav-mobile" class="right hide-on-med-and-down">
                     <li><a href="Homepage.html">Homepage</a></li>
-                    <li><a href="information.html" class="active">Information</a></li>
+                    <li><a href="information.html">Information</a></li>
                     <li><a href="FAQ.html">FAQ</a></li>
                     <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contactus.html">Contact Us</a></li>
                 </ul>
-            </nav>
-            <hr class="headerbreak" />
-            <a href="contact.html" id="contactuslink">Contact Us</a>
-            <hr />
-        </header>
+            </div>
+        </nav>
+        <ul class="sidenav " id="mobile-demo">
+            <li><a href="Homepage.html">Homepage</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="FAQ.html">FAQ</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+        
+        <hr>
+        <h5 class="center">Your Data is Censoored</h5>
+        <hr>
+        
+        <h1 class="center">Immerse into a New World</h1>
+        <hr>
         <!-- Main Content Area -->
         <main>
             <!-- Hero / Introduction Section -->
@@ -370,10 +427,30 @@
         </main>
 
         <!-- Page Footer -->
-        <footer>
-            <hr class="headerbreak" />
-            <img src="CensoorLogo.png" alt="Censoor Brand Icon" id="footerlogo" />
-            <p>Copyright © 2026 Censoor LLC</p>
+        <footer class="page-footer black">
+         <hr>
+          <div class="container">
+            <div class="row">
+              <div class="col l4 s12">
+                <h5 class="white-text">Discover More about Censoor</h5>
+                <ul>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="information.html">
+                  <i class="small material-icons"> info</i> Information </a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="FAQ.html">
+                  <i class="small material-icons">question_answer</i> FAQ</a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="aboutus.html">
+                  <i class="small material-icons">people</i>About Us</a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="contact.html">
+                  <i class="small material-icons">contact_mail</i> Contact Us</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="footer-copyright ">
+            <div class="container center">
+            © Censoor LLC 2026
+            </div>
+          </div>
         </footer>
     </body>
 </html>
