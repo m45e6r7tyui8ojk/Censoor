@@ -2,65 +2,134 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <title>CSSTEST</title>
-        <link rel="stylesheet" href="csstest.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Censoor | Information & Technology Architecture</title>
+        
+        <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+
+        <!-- Materialize CDN - CSS & JAVASCRIPT here -->
+        <!-- Compiled and minified CSS -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+        <!-- Compiled and minified JavaScript -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+
+        <!-- Google Icon Font -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        
+        <!-- JavaScript/jQuery Function Initialization inside <script> </script>  -->
+        <script>
+            $(document).ready(function() {
+                $('.sidenav').sidenav();
+                $('.parallax').parallax();
+                $('.slider').slider({indicators:false, height:500, interval:2000});
+            });
+        </script>
         
     </head>
-    
+
     <style>
         @font-face {
             font-family: "ArmikoOplima";
             src: url("ArmikoOplima.otf") format('opentype');
         }   
         body {
-            font-family: "ArmikoOplima"
+            font-family: "ArmikoOplima";
+            text-align: center;
+            margin: 5%, 0%
         }
-    </style>
+        #censoortitle {
+            height: 64px;
+            align-content: center
+        }
+        
+        a {
+        color: white;
+        text-decoration: none;
+        transition: 0.2s;
+        text-shadow: 0px 0px 1px blue, 0px 0px 1px red;
+        }
+
+        a:hover {
+        text-shadow: 8px 0px 1px blue, -8px 0px 1px red;
+
+        }
+        
+        i {
+            margin: 0px 10px;
+        }
+        
+        </style>
     
-    <body>
-            <img src="Censoor.png" alt="" id=censoortitle>
-            <ul id=pagetab>
-                <li><a href="">Homepage</a></li>
-                <li><a href="">Information</a></li>
-                <li><a href="">FAQ</a></li>
-                <li><a href="">About Us</a></li>
-                <li><a href="">Contact Us</a></li>
-            </ul>
-        <hr class=headerbreak>
-        <p id=slogan>Your Data is Censoored</p>
+    <body class="black white-text">
+        <nav>
+            <div class="nav-wrapper black">
+                <a href="#" class="brand-logo left">
+                    <a href="#" data-target="mobile-demo" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                    <img id="censoortitle" src="Censoor.png">
+                </a>
+                <ul id="nav-mobile" class="right hide-on-med-and-down">
+                    <li><a href="Homepage.html">Homepage</a></li>
+                    <li><a href="information.html">Information</a></li>
+                    <li><a href="FAQ.html">FAQ</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="contactus.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+        <ul class="sidenav " id="mobile-demo">
+            <li><a href="Homepage.html">Homepage</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="FAQ.html">FAQ</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+        
+        <hr>
+        <h5 class="center">Your Data is Censoored</h5>
         <hr>
         
         <h1>What is Censoor?</h1>
         <hr class=headerline>
         <!--WHATEVER THE WEBSITE IS-->
-        <section>
-            <p>
-            Censoor is a VR gaming and entertainment company focused on creating fast, immersive experiences through advanced audio and visual technology.
+        <div class="row">
+            <div class="col l8 offset-l2 s12">
+                <div class="card black">
+                    <div class="card-content">
+                        <p class="flow-text">
+                            Censoor is a VR gaming and entertainment company focused on creating fast, immersive experiences through advanced audio and visual technology.
             Our goal is to make virtual reality more exciting, comfortable, and accessible while giving users experiences that feel realistic and engaging.
             Our VR systems combine high-quality displays, motion tracking, wireless technology, audio, adjustable lenses, comfortable padding, and long-lasting battery
             life to create an experience that keeps users focused on the virtual world. At Censoor, we also believe that your data belongs to you.
             We hate data farms just as much as you do, which is why we will never sell your personal data to other companies for any price.
             We are building Censoor around one simple idea: immersive entertainment should be exciting without sacrificing your privacy.
-        </section>
-        <aside>
-           <img src="VRIimage.jpg" alt="">
-        </aside>
+                        </p>
+                        
+                    </div>
+                    <div class="card-image">
+                        <img src="VRIimage.jpg">
+                    </div>
+                </div>
+            </div>
+        </div>
         <hr class="headerbreak">
         <h1>What Does Censoor Value?</h1>
         <hr class="headerline">
-        
-        <section>
-            <p>
-                Censoor stands out by putting privacy and the user experience at the center of our products.
+        <div class="row">
+            <div class="col l8 offset-l2 s12">
+                <div class="card black">
+                    <div class="card-content">
+                        <p class="flow-text">
+                            Censoor stands out by putting privacy and the user experience at the center of our products.
                 Instead of treating personal data as another source of profit, we believe users should have control over their information.
                 We also focus on creating VR systems that are comfortable, simple to use, and built for an immersive experience. 
                 From adjustable lenses and soft padding to wireless technology and long-lasting battery life, every feature is designed with the user in mind.
                 Step into the future of VR with Censoor. Experience immersive entertainment without giving up your privacy.
-            </p>
-        </section>
-        <aside>
-            
-        </aside>
+                        </p>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
         <hr class="headerbreak">
         <h1>Who Makes Up Censoor</h1>
         <hr class="headerline">
@@ -72,10 +141,30 @@
         
         
         
-        <footer>
-            <hr class=headerbreak>
-            <img src="CensoorLogo.png" alt="" id=footerlogo>
-            <p>Copyright &copy; 2026 Censoor LLC</p>
+        <footer class="page-footer black">
+         <hr>
+          <div class="container">
+            <div class="row">
+              <div class="col l4 s12">
+                <h5 class="white-text">Discover More about Censoor</h5>
+                <ul>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="Homepage.html">
+                  <i class="small material-icons"> home</i> Home </a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="information.html">
+                  <i class="small material-icons">info</i>Information</a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="FAQ.html">
+                  <i class="small material-icons">question_answer</i> FAQ</a></li>
+                  <li><a class="grey-text text-lighten-3 valign-wrapper" href="contact.html">
+                  <i class="small material-icons">contact_mail</i> Contact Us</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="footer-copyright ">
+            <div class="container center">
+            © Censoor LLC 2026
+            </div>
+          </div>
         </footer>
     </body>
 </html>
