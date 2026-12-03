@@ -20,7 +20,7 @@
         <script>
             $(document).ready(function() {
                 $('.sidenav').sidenav();
-                $('.parallax').parallax();
+                $('.parallax').parallax({responsiveThreshold:0});
                 $('.slider').slider({indicators:false, height:500, interval:2000});
             });
         </script>
@@ -56,6 +56,10 @@
         
         i {
             margin: 0px 10px;
+        }
+        
+        .parallax {
+            width: fit-content;
         }
         
         </style>
@@ -104,13 +108,17 @@
             We are building Censoor around one simple idea: immersive entertainment should be exciting without sacrificing your privacy.
                         </p>
                         
+                        
                     </div>
-                    <div class="card-image">
-                        <img src="VRIimage.jpg">
-                    </div>
+                    
                 </div>
             </div>
         </div>
+        
+        <div class="parallax-container">
+            <div class="parallax"><img src="VRIimage.jpg"></div>
+        </div>
+        
         <hr class="headerbreak">
         <h1>What Does Censoor Value?</h1>
         <hr class="headerline">
