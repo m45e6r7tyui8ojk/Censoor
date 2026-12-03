@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+   <!--Change Form-->
     <head>
         <meta charset="UTF-8" />
         <title>CSSTEST</title>
@@ -122,9 +123,17 @@
                                 <label for="icon_telephone">Telephone</label>
                             </div>
                             <div class="input-field col s12">
+                                <select name="comment_type" id="comment_type" class="browser-default">
+                                   <option value="" disabled selected> Choose a comment type</option>
+                                    <option value="question">Question</option>
+                                    <option value="further">Further Contact</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="input-field col s12">
                                 <i class="material-icons prefix">message</i>
                                 <textarea id="textarea1" class="materialize-textarea" name="comment"></textarea>
-                                <label for="textarea1">Comments</label>
+                                <label for="textarea1" id="comment_label">Comments</label>
                             </div>
                         </div>
                         <input type="submit" value="Submit" class="black btn-large">
@@ -158,5 +167,29 @@
             </div>
           </div>
         </footer>
+        
+        <script>
+    
+            const commentType = document.getElementById("comment_type");
+            const commentLabel = document.getElementById("comment_label");
+            let commentPlaceholder = ""
+            
+            commentType.addEventListener("change", function(event) {
+                console.log("Selected value:", event.target.value);
+                if (event.target.value === "") {
+                    commentPlaceholder = "Choose a comment type";
+                } else if (event.target.value === "question") {
+                    commentPlaceholder = "Ask us some questions";
+                } else if (event.target.value === "further") {
+                    commentPlaceholder = "Type a message to contact us further";
+                } else if (event.target.value === "other"){
+                    commentPlaceholder = "Type any comments";
+                }
+                commentLabel.textContent = commentPlaceholder
+            })
+        
+        </script>
+        
     </body>
+    
 </html>
